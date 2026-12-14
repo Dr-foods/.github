@@ -3,34 +3,40 @@
 </p>
 
 <h1 align="center">Dr Foods</h1>
-<p align="center"><strong>Food you can count on.</strong></p>
-<p align="center">Weekly food at a locked price, delivered or picked up.<br/>If income stops, your food doesn’t.</p>
+<p align="center"><strong>Don’t just eat, eat right.</strong></p>
+<p align="center">Your personal nutritionist, for every home.</p>
 
 ---
 
 ### Why we exist
 
-Food prices move every month, and one bad month can empty a kitchen. Dr Foods is **food insurance for every home**: a weekly plan sized to your household, a price that stays put, and a safety net for the months when things go wrong.
+Most of us just eat: whatever is there, whatever is cheap, whatever is quick. Deciding what to eat every day is tiring, good advice is hard to reach, and eating well feels expensive.
 
-### What we’re building
+**Our mission:** empowering individuals with affordable, personalised food nutrition while fostering a transparent, community-centred system.
+
+### The Dr Foods app (free)
 
 | | |
 |---|---|
-| <img src="assets/price-lock.svg" width="22"/> **Price Lock** | Your weekly price is fixed for 3, 6 or 12 months. |
-| <img src="assets/safety-net.svg" width="22"/> **Food Safety Net** | Lose your job, land in hospital or lose someone close, and we keep food coming. |
-| <img src="assets/basket.svg" width="22"/> **Food Bank** | Staples bought in bulk, checked and packed by us. |
-| <img src="assets/ai.svg" width="22"/> **Dr Foods AI** | Meals planned around your family, budget and health. |
-| <img src="assets/team.svg" width="22"/> **For business** | A food benefit your team feels every week. |
+| <img src="assets/ai.svg" width="22"/> **Dr Foods AI** | Meals planned for each person in your home, from their health goals and allergies, within your budget. |
+| <img src="assets/list.svg" width="22"/> **Recipes & shopping list** | Nigerian recipes with nutrition and cost, and one list for the market. |
+| <img src="assets/star.svg" width="22"/> **Eat-right rewards** | Points for meals you follow, turned into food credit. |
+| <img src="assets/person.svg" width="22"/> **Dietitians** | One-to-one sessions with qualified dietitians. |
+| <img src="assets/team.svg" width="22"/> **Community** | Tips and recipes from other homes, with prices kept in the open. |
 
-Delivered to your door, priced by distance, or **free pickup** on supply day.
+### Dr Foods Bank (add-on)
+
+<img src="assets/basket.svg" width="22"/> **Know where your next meal is coming from.** Weekly staples at a <img src="assets/price-lock.svg" width="16"/> **locked price**, delivered or picked up free, with a <img src="assets/safety-net.svg" width="16"/> **Safety Net** if income stops.
+
+**For business:** help your team eat right, every week.
 
 ### How we work
 
-- **Free first.** Anyone can look around before paying for anything.
-- **Plain about money.** Prices, fees and dates up front.
+- **Free first.** Your meal plan never sits behind a paywall.
+- **Open.** Prices, price changes and rules are public. Your data is yours.
 - **Simple.** Few words, few taps.
-- **Steady.** We’re the calm thing in a hard month.
+- **Caring, not clinical.** Food guidance, with a dietitian when you need one.
 
 ---
 
-<p align="center"><sub>Dr Foods · Food you can count on.</sub></p>
+<p align="center"><sub>Dr Foods · Don’t just eat, eat right.</sub></p>
